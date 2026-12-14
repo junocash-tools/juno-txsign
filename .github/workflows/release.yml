@@ -54,13 +54,13 @@ jobs:
             rust_target: aarch64-unknown-linux-musl
             zig_target: aarch64-linux-musl
           - name: darwin-amd64
-            runs-on: macos-14
+            runs-on: macos-15
             goos: darwin
             goarch: amd64
             rust_target: x86_64-apple-darwin
             zig_target: ""
           - name: darwin-arm64
-            runs-on: macos-14
+            runs-on: macos-15
             goos: darwin
             goarch: arm64
             rust_target: ""
